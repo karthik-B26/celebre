@@ -2,7 +2,8 @@ node_modules/
 client/node_modules/
 dist/
 client/dist/
-storage/
+/storage/
 .env
 *.log
 .DS_Store
+
